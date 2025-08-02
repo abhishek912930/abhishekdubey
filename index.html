@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thoda South Ho Jaye</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h3>🍚 Thoda South Ho Jaye</h3>
+    <nav>
+      <input type="text" placeholder="Search..." />
+      <button>🔍</button>
+      <a href="#">Menu</a>
+    </nav>
+  </header>
+
+  <div class="main-container">
+    <!-- Left Section -->
+    <div class="left-section">
+      <section class="hero">
+        <h2>Delicious Food, Delivered Fast</h2>
+        <p>Order now from your favorite South Indian dishes</p>
+      </section>
+
+      <section class="menu">
+        <h2>Popular Dishes</h2>
+        <div class="food-container">
+          <div class="food-card">
+            <img src="Idli.jpg" alt="Idli" />
+            <h3>Idli</h3>
+            <p>₹ Free</p>
+            <button onclick="addToOrder('Idli')">Order</button>
+          </div>
+          <div class="food-card">
+            <img src="Dosa.jpg" alt="Dosa" />
+            <h3>Dosa</h3>
+            <p>₹ Free</p>
+            <button onclick="addToOrder('Dosa')">Order</button>
+          </div>
+          <div class="food-card">
+            <img src="Uttapam.jpg" alt="Uttapam" />
+            <h3>Uttapam</h3>
+            <p>₹ Free</p>
+            <button onclick="addToOrder('Uttapam')">Order</button>
+          </div>
+          <!-- Add more dishes if needed -->
+        </div>
+      </section>
+    </div>
+
+    <!-- Right Section -->
+    <div class="right-section">
+      <h3>Your Order 🛒</h3>
+      <ul id="orderList" class="order-list"></ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Thoda South Ho Jaye. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function addToOrder(item) {
+      const list = document.getElementById('orderList');
+      const li = document.createElement('li');
+      li.textContent = item;
+      list.appendChild(li);
+    }
+  </script>
+</body>
+</html>
